@@ -1,0 +1,9 @@
+.weather-container{
+    width: 350px;
+    text-align: center;
+    margin: 100px auto;
+    box-shadow: 0px 0px 7px black;
+    padding: 15px;
+    border-radius: 15px;
+}
+
